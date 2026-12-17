@@ -1,1 +1,3 @@
-les grosses fesses de maeva
+git add .
+git commit -m "ton message"
+git push origin nom_de_ta_branch
