@@ -13,14 +13,15 @@ PHOTOS = {
     "Meryl": ("artistes/meryl.jpg", "Valentine barns, CC BY-SA 4.0, via Wikimedia Commons"),
     "Kerchak": ("artistes/kerchak.jpg", "J24N, CC BY-SA 4.0, via Wikimedia Commons"),
     "Kaaris": ("artistes/kaaris.jpg", "Ojihfoezsfhen, CC0, via Wikimedia Commons"),
+    "ISS": ("artistes/ISS-bio.jpg", ""),
 }
 
 LIEU = "Parc du scex, Sion"
 
 SOIREES = [
     # (nom, jour de juillet 2027, [(artiste, style, heure, minute)])
-    ("Vendredi – Soirée d'ouverture", 16, [("Rimk", "Rap fr", 19, 0), ("Niska", "Rap fr", 21, 0), ("ISS", "Rap fr", 23, 0)]),
-    ("Samedi – Grande scène", 17, [("Meryl", "dancehall", 18, 0), ("Kerchak", "Rap fr", 20, 0), ("Kaaris", "Rap fr", 22, 30)]),
+    ("Vendredi – Soirée d'ouverture", 16, [("ISS", "Rap fr", 19, 0), ("Niska", "Rap fr", 21, 0), ("Rimk", "Rap fr", 23, 0)]),
+    ("Samedi – Grande scène", 17, [("Kerchak", "Rap fr", 18, 0), ("Meryl", "dancehall", 20, 0), ("Kaaris", "Rap fr", 22, 30)]),
 ]
 
 

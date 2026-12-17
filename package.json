@@ -1,0 +1,9 @@
+{
+	"name": "lefessestival",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"setup": "node lancer.mjs setup",
+		"dev": "node lancer.mjs"
+	}
+}
